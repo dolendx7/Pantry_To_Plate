@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+backend/env/
+backend/.env
+*.egg-info/
+dist/
+build/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+backend/staticfiles/
+backend/mediafiles/
+backend/media/
+backend/logs/
+backend/image_results.json
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+backend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+*.local
+
+# IDEs
+.vscode/
+.idea/
+.vercel
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Uploads
+backend/backend/temp_images/
+*.webp
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
