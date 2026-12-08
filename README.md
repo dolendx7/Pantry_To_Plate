@@ -3,7 +3,6 @@
 > **AI-Powered Family Kitchen Management Platform**  
 > *No more "what to cook today?" — Let AI manage your kitchen, family, and table.*
 
-🚀 **Live Demo:** [https://pantry-to-plate-dolen.vercel.app](https://pantry-to-plate-dolen.vercel.app)
 
 [![Live Demo](https://img.shields.io/badge/Demo-Live%20on%20Vercel-black?style=for-the-badge&logo=vercel)](https://pantry-to-plate-dolen.vercel.app)
 [![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge&logo=github)](https://github.com/dolendx7/Pantry_To_Plate)
